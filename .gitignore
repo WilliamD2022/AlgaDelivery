@@ -1,0 +1,13 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# JDK baixado pela IDE (não versionar nunca)
+.jdks/
+
+# Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# Sistema
+.DS_Store

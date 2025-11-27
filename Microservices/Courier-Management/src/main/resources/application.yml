@@ -1,0 +1,17 @@
+# src/main/resources/application.yml
+spring:
+  application:
+    name: courier-management
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/courierdb
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: update   # cria/atualiza tabelas automaticamente
+    show-sql: true       # se quiser ver os SQLs no console
+    properties:
+      hibernate:
+        format_sql: true
